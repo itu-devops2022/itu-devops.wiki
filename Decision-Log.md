@@ -9,10 +9,10 @@ We decided to use AWS as our server because one team member has free access. Thi
 # Week 2
 ## Programming language
 We had a couple of recommendations from the course and we decided to try some of them out:
-* Crystal using Kemal - We decided this was not the best option because we saw how little documentation, support and community there were around the framework and programming language. We would also have to learn a new templating language that in proprietary to the tech stack.
-* Go using Gorilla - It had some nice properties like good support and tutorials, but the language is object oriented. We did not find many downsides, other than the complexity of the framework. Go has many advantages, like strict typing and is relatively performant
-* Ruby using Sinatra - When comparing it to the other frameworks it was very minimalistic, and we would have to import other libraries to handle thinks like database support. It is meant to be used by small web applications and is useful for that, but compared to the other web frameworks we looked at, it was not as scalable and flexible in a nicely wrapped package.
-* Elixir using Phoenix - It is performant and has a large community behind it. There are a lot of community provided tutorials and excellent documentation from the creators. The biggest downside we noticed was IDE support. While they are actively working on better support, some recent language changes are not updated in the language plugins and using those features will result in many errors that are actually false positives.
+* **Crystal using Kemal** - We decided this was not the best option because we saw how little documentation, support and community there were around the framework and programming language. We would also have to learn a new templating language that in proprietary to the tech stack.
+* **Go using Gorilla** - It had some nice properties like good support and tutorials, but the language is object oriented. We did not find many downsides, other than the complexity of the framework. Go has many advantages, like strict typing and is relatively performant
+* **Ruby using Sinatra** - When comparing it to the other frameworks it was very minimalistic, and we would have to import other libraries to handle thinks like database support. It is meant to be used by small web applications and is useful for that, but compared to the other web frameworks we looked at, it was not as scalable and flexible in a nicely wrapped package.
+* **Elixir using Phoenix** - It is performant and has a large community behind it. There are a lot of community provided tutorials and excellent documentation from the creators. The biggest downside we noticed was IDE support. While they are actively working on better support, some recent language changes are not updated in the language plugins and using those features will result in many errors that are actually false positives.
 
 In the end we went with Elixir and Phoenix.
 
