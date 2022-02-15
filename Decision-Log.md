@@ -1,0 +1,30 @@
+# Week 1
+## Git and using GitHub
+We chose to use git and GitHub, because most of the tutorials from the course and workflow is using git.
+
+## AWS
+We decided to use AWS as our server because one team member has free access. This allows us to work distributed, but test the website remotely.
+
+
+# Week 2
+## Programming language
+We had a couple of recommendations from the course and we decided to try some of them out:
+* Crystal using Kemal - We decided this was not the best option because we saw how little documentation, support and community there were around the framework and programming language. We would also have to learn a new templating language that in proprietary to the tech stack.
+* Go using Gorilla - It had some nice properties like good support and tutorials, but the language is object oriented. We did not find many downsides, other than the complexity of the framework. Go has many advantages, like strict typing and is relatively performant
+* Ruby using Sinatra - When comparing it to the other frameworks it was very minimalistic, and we would have to import other libraries to handle thinks like database support. It is meant to be used by small web applications and is useful for that, but compared to the other web frameworks we looked at, it was not as scalable and flexible in a nicely wrapped package.
+* Elixir using Phoenix - It is performant and has a large community behind it. There are a lot of community provided tutorials and excellent documentation from the creators. The biggest downside we noticed was IDE support. While they are actively working on better support, some recent language changes are not updated in the language plugins and using those features will result in many errors that are actually false positives.
+
+In the end we went with Elixir and Phoenix.
+
+## Database 
+When deciding to pick a database we looked at the different options provided by Ecto the database layer shipped with Phoenix. Their recommendation is Postgres and since we have developer experience with this database and it is open source and has a huge development community behind it we decided this was the best choice.
+
+## Docker
+We chose to use docker because we are running different operating systems, and want to abstract this away. 
+We don't yet have many good reasons, because the programming language already compiles to all major versions of the different operating systems. It seems to make things more complicated, and more prone to security issues, because we lock the dependencies and OS version. One good reason to use docker-compose is because we need to setup the environment on the computer where we have a separate database and the web application. Because we don't want to set it up manually, we create a compose file and let it do its magic.
+
+Using docker will be useful if we in the future need to run different versions of the programming or some of the other dependencies like the database. We are trying to future-proof the application.
+
+# Week 3
+## Vagrant
+We have an AWS instance and don't want to manually configure and setup the environment every time we move to a new provider or change the subscription/service. It will also make it easier to develop the application because we will get the same behaviour in the development environment and in production.
