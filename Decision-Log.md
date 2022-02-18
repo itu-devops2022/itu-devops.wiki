@@ -28,3 +28,6 @@ Using docker will be useful if we in the future need to run different versions o
 # Week 3
 ## Vagrant
 We have an AWS instance and don't want to manually configure and setup the environment every time we move to a new provider or change the subscription/service. It will also make it easier to develop the application because we will get the same behaviour in the development environment and in production.
+
+## API
+We decided to make a service that redirects to our internal API because that is what is required by Elixir.
