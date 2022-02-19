@@ -30,4 +30,4 @@ Using docker will be useful if we in the future need to run different versions o
 We have an AWS instance and don't want to manually configure and setup the environment every time we move to a new provider or change the subscription/service. It will also make it easier to develop the application because we will get the same behaviour in the development environment and in production.
 
 ## API
-We decided to make a service that redirects to our internal API because that is what is required by Elixir.
+We decided to implement our API in the endpoint /api/ and then internally redirect to it. The simulator can call localhost:4000/latest and if the request header accepts JSON then we map it to localhost:4000/api/latest. We do this in order to keep the api endpoints clean by placing them all in /api/ and in order to not duplicate our router and endpoints. We also want to run different pipelines depending on if the request is coming from a browser or the simulator, and Elixir lets us achieve this if we add /api/.
