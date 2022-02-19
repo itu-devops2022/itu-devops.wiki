@@ -14,7 +14,10 @@ We had a couple of recommendations from the course and we decided to try some of
 * **Ruby using Sinatra** - When comparing it to the other frameworks it was very minimalistic, and we would have to import other libraries to handle thinks like database support. It is meant to be used by small web applications and is useful for that, but compared to the other web frameworks we looked at, it was not as scalable and flexible in a nicely wrapped package.
 * **Elixir using Phoenix** - It is performant and has a large community behind it. There are a lot of community provided tutorials and excellent documentation from the creators. The biggest downside we noticed was IDE support. While they are actively working on better support, some recent language changes are not updated in the language plugins and using those features will result in many errors that are actually false positives.
 
+From the Elixir/phoenix developers:
+> "Elixir and Phoenix are fast. For example, tests of Elixir’s performance show much better results during software testing services than those for Ruby, and Phoenix response times are measured in microseconds. Impressive, isn’t it? Speed matters a lot when we speak about user experience. It is great to see that the app reacts and responds quickly to all actions. Additionally, good performance helps to save energy and money." source
 In the end we went with Elixir and Phoenix.
+
 
 ## Database 
 When deciding to pick a database we looked at the different options provided by Ecto the database layer shipped with Phoenix. Their recommendation is Postgres and since we have developer experience with this database and it is open source and has a huge development community behind it we decided this was the best choice.
