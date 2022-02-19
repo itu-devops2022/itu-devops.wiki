@@ -15,8 +15,7 @@ We had a couple of recommendations from the course and we decided to try some of
 * **Elixir using Phoenix** - It is performant and has a large community behind it. There are a lot of community provided tutorials and excellent documentation from the creators. The biggest downside we noticed was IDE support. While they are actively working on better support, some recent language changes are not updated in the language plugins and using those features will result in many errors that are actually false positives.
 
 From the Elixir/phoenix developers:
-> "Elixir and Phoenix are fast. For example, tests of Elixir’s performance show much better results during software testing services than those for Ruby, and Phoenix response times are measured in microseconds. Impressive, isn’t it? Speed matters a lot when we speak about user experience. It is great to see that the app reacts and responds quickly to all actions. Additionally, good performance helps to save energy and money." source
-In the end we went with Elixir and Phoenix.
+> "Elixir and Phoenix are fast. For example, [tests of Elixir’s performance](https://mlsdev.com/services/software-testing) show much better results during software testing services than those for Ruby, and Phoenix response times are measured in microseconds. Impressive, isn’t it? Speed matters a lot when we speak about user experience. It is great to see that the app reacts and responds quickly to all actions. Additionally, good performance helps to save energy and money." [source](https://mlsdev.com/blog/elixir-programming-facts-to-know-for-better-app-development)
 
 
 ## Database 
