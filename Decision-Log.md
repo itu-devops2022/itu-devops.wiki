@@ -14,6 +14,8 @@ We had a couple of recommendations from the course and we decided to try some of
 * **Ruby using Sinatra** - When comparing it to the other frameworks it was very minimalistic, and we would have to import other libraries to handle thinks like database support. It is meant to be used by small web applications and is useful for that, but compared to the other web frameworks we looked at, it was not as scalable and flexible in a nicely wrapped package.
 * **Elixir using Phoenix** - It is performant and has a large community behind it. There are a lot of community provided tutorials and excellent documentation from the creators. The biggest downside we noticed was IDE support. While they are actively working on better support, some recent language changes are not updated in the language plugins and using those features will result in many errors that are actually false positives.
 
+Another advantage of using Phoenix/Elixir is that the Phoenix framework is under the MIT License and therefore open for us to use, distribute derivatives and modify in any way we like. We are not safe from patent trolls, but we do not think for this project this will be a major issue.
+
 From the Elixir/phoenix developers:
 > "Elixir and Phoenix are fast. For example, [tests of Elixir’s performance](https://mlsdev.com/services/software-testing) show much better results during software testing services than those for Ruby, and Phoenix response times are measured in microseconds. Impressive, isn’t it? Speed matters a lot when we speak about user experience. It is great to see that the app reacts and responds quickly to all actions. Additionally, good performance helps to save energy and money." [source](https://mlsdev.com/blog/elixir-programming-facts-to-know-for-better-app-development)
 
@@ -33,3 +35,7 @@ We have an AWS instance and don't want to manually configure and setup the envir
 
 ## API
 We decided to implement our API in the endpoint /api/ and then internally redirect to it. The simulator can call `localhost:4000/latest` and if the request header accepts JSON then we map it to `localhost:4000/api/latest`. We do this in order to keep the api endpoints clean by placing them all in /api/ and in order to not duplicate our router and endpoints. We also want to run different pipelines depending on if the request is coming from a browser or the simulator, and Elixir lets us achieve this if we add /api/.
+
+# Week 4
+## Using Travis
+
