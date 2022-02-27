@@ -39,3 +39,10 @@ We decided to implement our API in the endpoint /api/ and then internally redire
 # Week 4
 ## Using Travis
 Regarding CI/CD services, we were considering either TravisCI or GitHub Actions. We chose the former service due to it being older (mature) and having a larger community. GitHub Actions would also have been a good choice since we are already using GitHub as a SCM and it also provides prebuilt configuration pipelines (prevent reinventing the wheel). However, it is relatively new and did therefore not choose it. Furthermore, when GitHub Actions is getting more established over the years, it should be relatively easy to migrate from TravisCI to GitHub Actions: https://docs.github.com/en/actions/migrating-to-github-actions/migrating-from-travis-ci-to-github-actions.
+The biggest problem we have faced yet is that we are limited by the travis trial period of 30 days with 10000 tokens. We might change to another CI if this becomes a problem.
+
+## Migrating to a github organization
+We have decided to migrate the repository to an organization because it gives us more flexibilty when setting up the CI/CD for the repository. We need admin access and it seems like the best way.
+
+## Trying out DigitalOcean
+We have decided to try out digital ocean because we want to test different solutions and the AWS instance seemed to make it complicated to set up vagrant and CI/CD. The difficulties stem from all group members not being able to access the server and ending up with one person doing the server management and the others doing the code updates. We might reevaluate this later, because it seems like the digital ocean instance has a very limited trial period.
