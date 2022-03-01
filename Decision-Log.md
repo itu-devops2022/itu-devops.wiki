@@ -46,3 +46,10 @@ We have decided to migrate the repository to an organization because it gives us
 
 ## Trying out DigitalOcean
 We have decided to try out digital ocean because we want to test different solutions and the AWS instance seemed to make it complicated to set up vagrant and CI/CD. The difficulties stem from all group members not being able to access the server and ending up with one person doing the server management and the others doing the code updates. We might reevaluate this later, because it seems like the digital ocean instance has a very limited trial period.
+
+# Week 5
+## Fixing bugs in API
+We've discovered a bug in our API during internal testing. We decided to fix it first so the simulator can test our implementation without any errors. The bug is connected with the password hashing mechanism and automatic database population. It simply times out as hashing took too much time. Our solution was to lower hashing standards and do not populate the database automatically. 
+
+## Switching to DigitalOcean
+It was discussed inside the team, the majority of people would like to use DigitalOcean instead of AWS. We decided to switch to this platform by creating a new branch with the refactored Vagrant file and setting up Travis pipeline there. It'll benefit our future work as many examples presented during the course are meant for DigitalOcean and people feel generally more confident with it. 
