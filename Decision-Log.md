@@ -1,6 +1,6 @@
 # Week 1
 ## Git and using GitHub
-We chose to use git and GitHub, because most of the tutorials from the course and workflow is using git.
+We chose to use git and GitHub, because most of the tutorials from the course and workflow is using git. There is also a familiarity factor in this decision, because we have all used git for years and this will help us to move quicker. Some members have experience with hg (mercurial) and find it has worse tools and less integrations than git has.
 
 ## AWS
 We decided to use AWS as our server because one team member has free access. This allows us to work distributed, but test the website remotely.
