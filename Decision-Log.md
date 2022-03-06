@@ -57,3 +57,5 @@ It was discussed inside the team, the majority of people would like to use Digit
 
 ## 
 We decided that our database and our server will be running on separate droplets, this will make it easier for us to keep our database persistent. Since we are running them on different droplets there is no need for us to use docker-compose any longer.
+
+## Release strategy
