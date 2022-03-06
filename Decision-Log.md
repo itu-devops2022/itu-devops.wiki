@@ -55,7 +55,8 @@ We've discovered a bug in our API during internal testing. We decided to fix it 
 It was discussed inside the team, the majority of people would like to use DigitalOcean instead of AWS. We decided to switch to this platform by creating a new branch with the refactored Vagrant file and setting up Travis pipeline there. It'll benefit our future work as many examples presented during the course are meant for DigitalOcean and people feel generally more confident with it. 
 
 
-## 
+## Multiple droplets
 We decided that our database and our server will be running on separate droplets, this will make it easier for us to keep our database persistent. Since we are running them on different droplets there is no need for us to use docker-compose any longer.
 
 ## Release strategy
+We have decided to release at least once a week automatically, but more releases will be allowed and can be manually triggered. Every time we push something, the CI runs, and if the build was successful, we merge the changes into a release branch automatically. This branch is reserved for releases only and should ideally never be pushed to manually. Once a week (Sundays around 18:00) the release is automatically made from the release branch, meaning only code that actually goes through the pipeline. The release is numbered automatically after the current week number. While this is not ideal for a real project, it will be fine for the duration of our project. If more than one version is released a week, the releases will automatically get numbered after which number of release in that week it is.
