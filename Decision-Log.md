@@ -67,3 +67,6 @@ We decided to follow slides and use Grafana and Prometheus. To be able to do it 
 ](https://top.gg/de/bot/916960367018651678) and [UptimeRobot](https://uptimerobot.com/). It helps us be informed about all problems and fix them quickly.
 ## Check functionality of the group DeadlyDevops
 The field with the URL wasn't provided at the time of exercises that week. After a few days, the link was added and merged to the main repo. The website doesn't perform very well. There is a link to the issue we've opened - [github.com/DeadlyDevops/minitwit/issues/1](https://github.com/DeadlyDevops/minitwit/issues/1).
+
+# Week 7
+tbd.
