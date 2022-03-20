@@ -60,3 +60,9 @@ We decided that our database and our server will be running on separate droplets
 
 ## Release strategy
 We have decided to release at least once a week automatically, but more releases will be allowed and can be manually triggered. Every time we push something, the CI runs, and if the build was successful, we merge the changes into a release branch automatically. This branch is reserved for releases only and should ideally never be pushed to manually. Once a week (Sundays around 18:00) the release is automatically made from the release branch, meaning only code that actually goes through the pipeline. The release is numbered automatically after the current week number. While this is not ideal for a real project, it will be fine for the duration of our project. If more than one version is released a week, the releases will automatically get numbered after which number of release in that week it is.
+
+# Week 6
+## Adding monitoring to the system
+We decided to follow slides and use Grafana and Prometheus. To be able to do it with Prometheus, we needed to use it with Elixir a plugin called [PromEx](https://hexdocs.pm/prom_ex/PromEx.html). There is [a short introduction on how it can be connected](https://grafana.com/blog/2021/04/28/get-instant-grafana-dashboards-for-prometheus-metrics-with-the-elixir-promex-library/). 
+## Check functionality of the group DeadlyDevops
+The field with the URL wasn't provided at the time of exercises that week. After a few days, the link was added and merged to the main repo. The website doesn't perform very well. There is a link to the issue we've opened - [github.com/DeadlyDevops/minitwit/issues/1](https://github.com/DeadlyDevops/minitwit/issues/1).
