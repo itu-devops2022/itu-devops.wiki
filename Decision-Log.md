@@ -63,6 +63,7 @@ We have decided to release at least once a week automatically, but more releases
 
 # Week 6
 ## Adding monitoring to the system
-We decided to follow slides and use Grafana and Prometheus. To be able to do it with Prometheus, we needed to use it with Elixir a plugin called [PromEx](https://hexdocs.pm/prom_ex/PromEx.html). There is [a short introduction on how it can be connected](https://grafana.com/blog/2021/04/28/get-instant-grafana-dashboards-for-prometheus-metrics-with-the-elixir-promex-library/). 
+We decided to follow slides and use Grafana and Prometheus. To be able to do it with Prometheus, we needed to use it with Elixir a plugin called [PromEx](https://hexdocs.pm/prom_ex/PromEx.html). There is [a short introduction on how it can be connected](https://grafana.com/blog/2021/04/28/get-instant-grafana-dashboards-for-prometheus-metrics-with-the-elixir-promex-library/). We use Discord as our community channel, so we added bots [Captain Hook
+](https://top.gg/de/bot/916960367018651678) and [UptimeRobot](https://uptimerobot.com/). It helps us be informed about all problems and fix them quickly.
 ## Check functionality of the group DeadlyDevops
 The field with the URL wasn't provided at the time of exercises that week. After a few days, the link was added and merged to the main repo. The website doesn't perform very well. There is a link to the issue we've opened - [github.com/DeadlyDevops/minitwit/issues/1](https://github.com/DeadlyDevops/minitwit/issues/1).
