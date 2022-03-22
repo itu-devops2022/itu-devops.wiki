@@ -69,4 +69,8 @@ We decided to follow slides and use Grafana and Prometheus. To be able to do it 
 The field with the URL wasn't provided at the time of exercises that week. After a few days, the link was added and merged to the main repo. The website doesn't perform very well. There is a link to the issue we've opened - [github.com/DeadlyDevops/minitwit/issues/1](https://github.com/DeadlyDevops/minitwit/issues/1).
 
 # Week 7
-tbd.
+## Software Quality, Maintainability & Technical Debt
+We've been searching for the right tools to analyse Elixir. Unfortunately, it's not supported by [SonarQube](https://www.sonarqube.org/features/multi-languages/). We explored other tools like Snyk and XXX. 
+
+Snyk has detected only issues connected with the postgres image dependencies, but sadly we can't do much about it.
+![](https://discord.com/channels/254324297810706433/938029432675926086/955055734138208256)
