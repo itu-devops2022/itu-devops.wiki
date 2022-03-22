@@ -70,7 +70,7 @@ The field with the URL wasn't provided at the time of exercises that week. After
 
 # Week 7
 ## Software Quality, Maintainability & Technical Debt
-We've been searching for the right tools to analyse Elixir. Unfortunately, it's not supported by [SonarQube](https://www.sonarqube.org/features/multi-languages/). We explored other tools like [Snyk](https://snyk.io/), [Codescene](https://codescene.com/) and [Codacy](https://www.codacy.com/). No major issues were detected. The main issue that has been detected only issues connected with the postgres image dependencies, but sadly we can't do much about it.
+We've been searching for the right tools to analyse Elixir. Unfortunately, it's not supported by [SonarQube](https://www.sonarqube.org/features/multi-languages/). We explored other tools like [Snyk](https://snyk.io/), [Codescene](https://codescene.com/) and [Codacy](https://www.codacy.com/). No major issues were detected. The main issue, that has been detected, is connected with the postgres image dependencies, but sadly we can't do much about it.
 ![](https://dawidwozniak.online/img/snyk.png)
 
 ## Licence analyse
