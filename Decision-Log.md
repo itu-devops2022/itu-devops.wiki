@@ -74,4 +74,4 @@ We've been searching for the right tools to analyse Elixir. Unfortunately, it's 
 ![](https://dawidwozniak.online/img/snyk.png)
 
 ## Licence analyse
-The licence of our code is [Apache License 2.0](https://github.com/itu-devops2022/itu-devops/blob/master/LICENSE). We used [scancode-toolkit](https://github.com/nexB/scancode-toolkit) and there were no problems detected with copyrights, package manifests & dependencies agreements.
+The licence of our code is [Apache License 2.0](https://github.com/itu-devops2022/itu-devops/blob/master/LICENSE). We used [scancode-toolkit](https://github.com/nexB/scancode-toolkit) to analyse our licence status but there were no problems detected with copyrights, package manifests & dependencies agreements etc..
