@@ -73,4 +73,4 @@ The field with the URL wasn't provided at the time of exercises that week. After
 We've been searching for the right tools to analyse Elixir. Unfortunately, it's not supported by [SonarQube](https://www.sonarqube.org/features/multi-languages/). We explored other tools like Snyk and XXX. 
 
 Snyk has detected only issues connected with the postgres image dependencies, but sadly we can't do much about it.
-![](https://discord.com/channels/254324297810706433/938029432675926086/955055734138208256)
+![](https://dawidwozniak.online/img/snyk.png)
