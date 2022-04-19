@@ -8,3 +8,8 @@ We need a proactive and systematic approach:
 
 
 # Pentesting
+For pentesting we used two tools, [zaproxy](https://www.zaproxy.org) and [arachni](https://www.arachni-scanner.com).
+Arachni was not able to detect anything serious. The only thing it detected was a `Missing 'X-Frame-Options header`.
+
+Zaproxy on the other hand was able to find some more things. The full report can be found here *Insert link to report*
+It suggested that our username field in `/register` and `/login` could be vulnerable to SQL injections. It suggested that the username `a AND 1=1 --` could be a possible vulnerability. Upon further investigation we have concluded that it is not a vulnerability, as our application will simply create a user with username `a AND 1=1 --`.
