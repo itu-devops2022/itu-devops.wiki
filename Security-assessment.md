@@ -39,7 +39,7 @@ Our security tool report suggested that our username field in `/register` and `/
 | Problem | Privacy Risk | Security Risk | Availability Risk | Recovery Risk | Estimated Total Risk |
 |--------------|----------------|---------------------|---------------------|---------------------|-------------------------------|
 | Lack of SSL Certificate  | High  | High | None | None | Medium |
-| SQL Incjection   | Low  | High | Medium | Low | High |
+| SQL Incjection   | Medium | High | Medium | Low | High |
 | DDoS Mitigation Services | Low  | Low | High | High | Medium |
 | Password policy | Medium  | Medium | None | None | Low |
 | Backup policy    | Low | Low | Low | High | Low |
