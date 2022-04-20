@@ -11,6 +11,12 @@ The first security risk is visible without any special security tools. Our websi
 
 ![Lack of SSL certificate](https://dawidwozniak.online/SSL.png)
 
+## XSS Injection
+Next security tests can also be conducted without special tools. MiniTwit allows a user to enter some input, therefore, it might be potentially a security risk of XSS Injection. Fortunately, our project is well secure against such attempts.
+
+
+![XSS Injection attempt](https://dawidwozniak.online/XSS.png)
+
 ## SQL Incjection
 ### Pentesting 
 For pentesting we used two tools, [zaproxy](https://www.zaproxy.org) and [arachni](https://www.arachni-scanner.com).
