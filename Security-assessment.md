@@ -17,6 +17,9 @@ Next security tests can also be conducted without special tools. MiniTwit allows
 
 ![XSS Injection attempt](https://dawidwozniak.online/XSS.png)
 
+## DDoS Mitigation Services
+Based on the research about the services that we use, they don't provide any mitigation services in case of DDoS attacks. Our current response will be limited to `connection timeout` errors displayed to the user who wants to access the website during attack time.
+
 ## SQL Incjection
 ### Pentesting 
 For pentesting we used two tools, [zaproxy](https://www.zaproxy.org) and [arachni](https://www.arachni-scanner.com).
