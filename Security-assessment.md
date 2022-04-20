@@ -7,7 +7,8 @@ We need a proactive and systematic approach:
 
 
 ## Lack of SSL Certificate
-Our website lacks an SSL certificate. It means all traffic is sent using the HTTP protocol that can be easily hijacked and manipulated.
+The first security risk is visible without any special security tools. Our website lacks an SSL certificate. It means all traffic is sent using the HTTP protocol that can be easily hijacked and manipulated.
+
 ![Lack of SSL certificate](https://dawidwozniak.online/SSL.png)
 
 ## SQL Incjection
