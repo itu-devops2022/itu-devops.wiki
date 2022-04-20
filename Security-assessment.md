@@ -36,10 +36,10 @@ Our server configuration doesn't allow us to create automated backups, so we rel
 Our security tool report suggested that our username field in `/register` and `/login` could be vulnerable to SQL injections. It suggested that the username `a AND 1=1 --` could be a possible vulnerability. Upon further investigation we have concluded that it is not a vulnerability, as our application will simply create a user with username `a AND 1=1 --`.
 
 # Risk assessment matrix
-| Probability  | S1: Negligible | S2: Marginal        | S3: Critical        | S4: Catastrophic    | Estimated Maximum Event Count |
+| Problem | Privacy Risk | Security Risk | Availability Risk | Recovery Risk | Estimated Total Risk |
 |--------------|----------------|---------------------|---------------------|---------------------|-------------------------------|
-| P5: Certain  | acceptable: 0  | **unacceptable: 0** | **unacceptable: 0** | **unacceptable: 0** | 1000000                       |
-| P4: Likely   | acceptable: 0  | **unacceptable: 0** | **unacceptable: 0** | **unacceptable: 0** | 10000                         |
-| P3: Possible | acceptable: 0  | acceptable: 0       | **unacceptable: 0** | **unacceptable: 0** | 100                           |
-| P2: Unlikely | acceptable: 0  | acceptable: 0       | acceptable: 0       | **unacceptable: 0** | 1                             |
-| P1: Rare     | acceptable: 0  | acceptable: 0       | acceptable: 0       | acceptable: 0       | 0                             |
+| Lack of SSL Certificate  | High  | High | None | None | Medium |
+| SQL Incjection   | Low  | High | Medium | Low | High |
+| DDoS Mitigation Services | Low  | Low | High | High | Medium |
+| Password policy | Medium  | Medium | None | None | Low |
+| Backup policy    | Low | Low | Low | High | Low |
