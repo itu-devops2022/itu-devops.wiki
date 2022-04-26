@@ -45,4 +45,4 @@ Our security tool report suggested that our username field in `/register` and `/
 | Backup policy    | Low | Low | Low | High | Low |
 
 # Another group security assessment
-We've checked the security of group L. There is a link to the issue we've opened: https://github.com/itu-devops2022/itu-devops/wiki/Security-assessment.
+We've checked the security of group L. There is a link to the issue we've opened: https://github.com/aske-w/itu-minitwit/issues/87.
