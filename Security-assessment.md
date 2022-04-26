@@ -43,3 +43,6 @@ Our security tool report suggested that our username field in `/register` and `/
 | DDoS Mitigation Services | Low  | Low | High | High | Medium |
 | Password policy | Medium  | Medium | None | None | Low |
 | Backup policy    | Low | Low | Low | High | Low |
+
+# Another group security assessment
+We've checked the security of group L. There is a link to the issue we've opened: https://github.com/itu-devops2022/itu-devops/wiki/Security-assessment.
