@@ -85,7 +85,7 @@ All the problems recorded on the charts [here](http://164.92.246.227/status.html
 
 # Week 8
 ## Logging into our system
-We used Grafana to see logs of our system. It's available publicly. You can check our logs here: [http://157.245.21.206:3000](http://157.245.21.206:3000).
+We used Grafana to see logs of our system. It's available publicly. You can check our logs here: [http://157.245.21.206:3000](http://157.245.21.206:3000). In the future, developers can potentially find problems in their applications during and after development. Log messages can still help to localize problems. You can also search your log data and make more sense.
 
 ## Our SLA 
 Our SLA is available in our repository under the link: [https://github.com/itu-devops2022/itu-devops/blob/master/sla.md](https://github.com/itu-devops2022/itu-devops/blob/master/sla.md).
