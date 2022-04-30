@@ -77,3 +77,17 @@ Link to Codacy analyse: [app.codacy.com/gh/itu-devops2022/itu-devops/dashboard](
 
 ## Licence analyse
 The licence of our code is [Apache License 2.0](https://github.com/itu-devops2022/itu-devops/blob/master/LICENSE). We used [scancode-toolkit](https://github.com/nexB/scancode-toolkit) to analyse our licence status but there were no problems detected with copyrights, package manifests & dependencies agreements etc..
+
+## Software maintenance 
+Our system implementation is done. Based on our observation, there are no errors because of our implementation or some missing features. However, we've been having problems with the app going down after about 2 days without any particular reason that we can find. Anyway, we aim to fix issues of ITU-MiniTwit as soon as possible, it means within 24 hours if it is not a super big issue that requires a big rewrite.
+
+All the problems recorded on the charts [here](http://164.92.246.227/status.html) are the result of this issue. We're trying to find the solution but it doesn't seem trivial. 
+
+# Week 8
+## Logging into our system
+We used Grafana to see logs of our system. It's available publicly. You can check our logs here: [http://157.245.21.206:3000](http://157.245.21.206:3000).
+
+## Our SLA 
+Our SLA is available in our repository under the link: [https://github.com/itu-devops2022/itu-devops/blob/master/sla.md](https://github.com/itu-devops2022/itu-devops/blob/master/sla.md).
+
+# Week 9
