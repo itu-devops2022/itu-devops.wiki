@@ -91,3 +91,22 @@ We used Grafana to see logs of our system. It's available publicly. You can chec
 Our SLA is available in our repository under the link: [https://github.com/itu-devops2022/itu-devops/blob/master/sla.md](https://github.com/itu-devops2022/itu-devops/blob/master/sla.md).
 
 # Week 9
+## Perform a Security Assessment
+Our security assessment and the result of the white hat attacks are available in our [Security assessment report](https://github.com/itu-devops2022/itu-devops/wiki/Security-assessment).
+
+# Week 10
+## Adding scaling to the project
+We added Docker Swarm cluster to our ITU-MiniTwit applications our components run as services and can be scaled as needed. We don't scale the database.
+
+## Software maintenance
+Unfortunately, nothing has changed compared to week 7.
+
+# Week 11
+## Workshop
+We've worked on using even more advantages of Docker Swarm. Nothing significant happened. 
+
+# Week 12
+## Encoding our infrastructure setup
+We've encoded our infrastructure with [Terraform](https://www.terraform.io/). As we've used DigitalOcean, so we needed to follow [this tutorial](https://github.com/itu-devops/itu-minitwit-docker-swarm-teraform) to get it working. 
+## Report
+This week, we also think how we approach the report and exam preparation.
