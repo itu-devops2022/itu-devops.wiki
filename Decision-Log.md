@@ -96,7 +96,7 @@ Our security assessment and the result of the white hat attacks are available in
 
 # Week 10
 ## Adding scaling to the project
-We added Docker Swarm cluster to our ITU-MiniTwit applications our components run as services and can be scaled as needed. We don't scale the database.
+We added Docker Swarm cluster to our ITU-MiniTwit applications our components run as services and can be scaled as needed. We don't scale the database. Scaling projects serves as a great model for organizational growth when it comes to inputs, outputs, processes, teams, and more. Scalability basically helps a project to adapt to a bigger scale than just the local context. It also means the concepts that you can use in a different context again. It is what you always should achieve. 
 
 ## Software maintenance
 Unfortunately, nothing has changed compared to week 7.
