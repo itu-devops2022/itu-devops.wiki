@@ -9,7 +9,7 @@ We need a proactive and systematic approach:
 For pentesting we used two tools, [zaproxy](https://www.zaproxy.org) and [arachni](https://www.arachni-scanner.com).
 Arachni was not able to detect anything serious. The only thing it detected was a `Missing 'X-Frame-Options header`.
 
-Zaproxy on the other hand was able to find some more things. The full report can be found here [here](https://github.com/itu-devops2022/itu-devops/blob/master/Devops-report.html)
+Zaproxy on the other hand was able to find some more things. The full report can be found [here](https://github.com/itu-devops2022/itu-devops/blob/master/Devops-report.html)
 
 # Security risk detected
 ## Lack of SSL Certificate
