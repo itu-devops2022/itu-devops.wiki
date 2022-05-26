@@ -73,3 +73,5 @@ We performed our security assessment according to industry standards. The best b
 | Backup policy            | Low          | Low           | Low               | High          | Low                  |
 
 ## Strategy for scaling and load balancing
+We have two different scaling strategies, horizontal and vertical scaling. Our architecture allows us to use both. We can change the size of the droplets in using our Terraform definitions, resulting in vertical scaling. We can also add more worker droplets and add them to our swarm and deploy application to them. 
+One limitation is that we always store the database on the leader node. This means that all database requests needs to go through this and means vertical scaling is most suitable for the leader droplet, while the worker droplets will be better scaled using horizontal scaling.
