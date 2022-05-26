@@ -6,6 +6,14 @@ To decide on a language we wanted to evaluate some current good choices for and 
 
 Below we have summarised our main findings, with more explained in our decision log [x]
 
+|                 | Advantages   | Downsides |
+| --------------- | ------------ | ------------- |
+| Ruby & Sinatra  | Minimalistic <br> Ruby has a lot of documentation and a big community behind it | Not scalable <br> Not flexible <br> Needs many other libraries | 
+| Crystal & Kemal          | Strongly typed       | (Almost) no documentation <br> Small community <br> Low support | 
+| Go & Gorilla | Good documentation and tutorials <br> Large community <br> Good support <br> Scalable <br> Strict typing |           | 
+| Elixir & Phoenix          | Performant <br> Good documentations and tutorials <br> Medium-sized community <br> Functional programming language <br> Easier to test       | There are some issues with language support in IDE        | 
+ 
+
 Our main choice was to choose between Elixir and Go. When testing Go, we experienced problems with bugs that we had difficulty debugging. We chose Elixir based on testability and the support for the Phoenix web framework.
 
 ### Choosing a database
