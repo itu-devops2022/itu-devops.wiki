@@ -85,10 +85,11 @@ All the problems recorded on the charts [here](http://164.92.246.227/status.html
 
 # Week 8
 ## Logging into our system
-We used Grafana to see logs of our system. It's available publicly. You can check our logs here: [http://157.245.21.206:3000](http://157.245.21.206:3000). In the future, developers can potentially find problems in their applications during and after development. Log messages can still help to localize problems. You can also search your log data and make more sense.
+We decided to use Loki for our project, because the integration with Elixir is better supported. It also have the benefit of requiring less processing power. The downside is that all text is not indexes and is more difficult to search for specific terms.
 
 ## Our SLA 
-Our SLA is available in our repository under the link: [https://github.com/itu-devops2022/itu-devops/blob/master/sla.md](https://github.com/itu-devops2022/itu-devops/blob/master/sla.md).
+We decided to create an SLA which is available in our repository under the link: [https://github.com/itu-devops2022/itu-devops/blob/master/sla.md](https://github.com/itu-devops2022/itu-devops/blob/master/sla.md).
+We decided to base this on a common format and filled in the blanks. We chose this because we are not lawyers and does not have any legal experience to base the report from.
 
 # Week 9
 ## Perform a Security Assessment
@@ -96,17 +97,8 @@ Our security assessment and the result of the white hat attacks are available in
 
 # Week 10
 ## Adding scaling to the project
-We added Docker Swarm cluster to our ITU-MiniTwit applications our components run as services and can be scaled as needed. We don't scale the database. Scaling projects serves as a great model for organizational growth when it comes to inputs, outputs, processes, teams, and more. Scalability basically helps a project to adapt to a bigger scale than just the local context. It also means the concepts that you can use in a different context again. It is what you always should achieve. 
-
-## Software maintenance
-Unfortunately, nothing has changed compared to week 7.
-
-# Week 11
-## Workshop
-We've worked on using even more advantages of Docker Swarm. Nothing significant happened. 
+We decided to add docker swarm to add the ability to horizontally scale our application. This should also help us achieving better performance and more concurrent users, but this is unverified. We currently only have 2 droplets in the swarm and 5 instances of the application running. This can easily be changed, but for the purpose of not spending too much money and wasting computing power this decision was made.
 
 # Week 12
 ## Encoding our infrastructure setup
-We've encoded our infrastructure with [Terraform](https://www.terraform.io/). As we've used DigitalOcean, so we needed to follow [this tutorial](https://github.com/itu-devops/itu-minitwit-docker-swarm-teraform) to get it working. 
-## Report
-This week, we also think how we approach the report and exam preparation.
+We decided to implement [Terraform](https://www.terraform.io/) to encode our infrastructure as code and be able to commit it into version control. This has the advantages that the structure is easily replicated and that we could change the structure to accommodate for changes. It also has the advantage of being cloud vender independent and make it easy to change between one vender and another.
