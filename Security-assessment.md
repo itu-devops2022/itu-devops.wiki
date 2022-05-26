@@ -33,13 +33,12 @@ The current setup doesn't limit the number of attempts to re-enter passwords for
 Our server configuration doesn't allow us to create automated backups, so we rely only on our irregular manual backups. In case of some issues, we'll recover a version of the database probably from about a week ago. 
 
 ## SQL Incjection
-Our security tool report suggested that our username field in `/register` and `/login` could be vulnerable to SQL injections. It suggested that the username `a AND 1=1 --` could be a possible vulnerability. Upon further investigation we have concluded that it is not a vulnerability, as our application will simply create a user with username `a AND 1=1 --`.
+Our security tool report suggested that our username field in `/register` and `/login` might be vulnerable to SQL injections. Upon further investigation we have concluded that it is not a vulnerability, as our application will simply create a user with username `a AND 1=1 --`.
 
 # Risk assessment matrix
 | Problem | Privacy Risk | Security Risk | Availability Risk | Recovery Risk | Estimated Total Risk |
 |--------------|----------------|---------------------|---------------------|---------------------|-------------------------------|
 | Lack of SSL Certificate  | High  | High | None | None | Medium |
-| SQL Incjection   | Medium | High | Medium | Low | High |
 | DDoS Mitigation Services | Low  | Low | High | High | Medium |
 | Password policy | Medium  | Medium | None | None | Low |
 | Backup policy    | Low | Low | Low | High | Low |
